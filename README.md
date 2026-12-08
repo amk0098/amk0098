@@ -1,31 +1,19 @@
-# Hi, I’m Arian Mohammadkhani
+# Arian Mohammadkhani
 
-I am building practical skills in **data analysis**, **machine learning**, and **software development**.
+B.Sc. Informatik student at Bergische Universität Wuppertal, focused on **data analysis and machine learning**.
+Looking for a **Werkstudent position or internship** in Data / ML / Python (Wuppertal, Düsseldorf, Köln or remote).
 
-I am currently preparing a portfolio for student roles and internships, with a focus on turning real-world data into clear, reproducible analyses and useful tools.
+**Tech:** Python · pandas · NumPy · scikit-learn · PyTorch · SHAP · Streamlit · pytest · R · SQL · Git
+**Languages:** German (C1) · English (C1) · Persian (native)
 
-## Current focus
+## Featured projects
 
-- Python for data processing, analysis, and machine learning
-- Time-series data and model evaluation
-- Reproducible project structure, testing, and documentation
-- R/Shiny for interactive data applications
+| Project | What it shows |
+|---|---|
+| [heatrisk-shap-analysis](https://github.com/amk0098/heatrisk-shap-analysis) | PyTorch MLP for next-day heat-day prediction (F1 0.52, beats LogReg/RF), explained with my own exact Shapley implementation vs. KernelSHAP and DeepSHAP |
+| [shapley-mlp-seminar](https://github.com/amk0098/shapley-mlp-seminar) | Seminar paper and talk on explaining neural networks with Shapley values (BUW, 12/2026) |
+| [heatrisk-deutschland](https://github.com/amk0098/heatrisk-deutschland) | End-to-end time-series ML on official DWD climate data: leakage-safe evaluation, baselines, Streamlit dashboard, tests |
+| [applied-machine-learning-project](https://github.com/amk0098/applied-machine-learning-project) | Welding quality prediction on ~362k time-series samples: feature extraction, clustering (incl. DTW), classification |
+| [python-shift-budget-allocator](https://github.com/amk0098/python-shift-budget-allocator) | Python + Excel automation for weekly staff-hour planning, built for a real retail store |
 
-## Selected projects
-
-- **[Applied Machine Learning: Welding Quality Prediction](https://github.com/amk0098/applied-machine-learning-project)**  
-  University learning project on time-series feature extraction, clustering, and classification. The repository clearly distinguishes the course material from my own work in progress.
-
-- **[Shift Budget Allocator](https://github.com/amk0098/python-shift-budget-allocator)**  
-  Python prototype for calculating fixed staffing commitments and remaining weekly hours from Excel input.
-
-- **[HeatRisk Deutschland](https://github.com/amk0098/heatrisk-deutschland)**
-  An original time series ML project using official German climate data to estimate next day heat day risk. The project will include a reproducible data pipeline, chronological evaluation, and an interactive results dashboard.
-
-## What I value in projects
-
-Clear problem statements · honest evaluation · reproducible code · useful documentation · thoughtful limitations
-
----
-
-I am actively developing this portfolio. Each showcased project includes context, technical decisions, and the next improvements planned.
+I care about honest evaluation, reproducible code and clear documentation.
