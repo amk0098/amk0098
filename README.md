@@ -1,9 +1,9 @@
 # Arian Mohammadkhani
 
-B.Sc. Informatik student at Bergische Universität Wuppertal, focused on **data analysis and machine learning**.
+B.Sc. Informatik student at Bergische Universität Wuppertal, focused on **data analysis and machine learning**.  
 Looking for a **Werkstudent position or internship** in Data / ML / Python (Wuppertal, Düsseldorf, Köln or remote).
 
-**Tech:** Python · pandas · NumPy · scikit-learn · PyTorch · SHAP · Streamlit · pytest · R · SQL · Git
+**Tech:** Python · pandas · NumPy · scikit-learn · PyTorch · SHAP · Streamlit · pytest · R · SQL · Git  
 **Languages:** German (C1) · English (C1) · Persian (native)
 
 ## Featured projects
